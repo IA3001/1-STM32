@@ -1,0 +1,95 @@
+# ============================================================
+# 只同步文档与源码，不同步大文件 / 构建产物 / 本机配置
+# ============================================================
+
+# ---------- 备份、临时文件、系统垃圾 ----------
+/backup/
+*.bak
+*.tmp
+*.rpt
+*.ddk
+*.edk
+*.mpf
+*.mpj
+*.omf
+*.__i
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ---------- 本机专用配置与日志（不是共享文档） ----------
+CommPort.ini
+config.ini
+Log_*.txt
+*.code-workspace
+.vscode/
+CLAUDE.md
+
+# ---------- 可执行文件 / 编译中间产物 ----------
+*.exe
+*.dll
+*.so
+*.lib
+*.a
+*.class
+*.jar
+!projects/mine-hmi-android/gradle/wrapper/gradle-wrapper.jar
+!projects/**/models/*.obj
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.crf
+*.d
+*.dep
+*.lnp
+*.plg
+*.tra
+*.axf
+*.bin
+*.hex
+*.elf
+
+# ---------- Keil 工程生成物（保留 .uvprojx / .uvoptx 与全部源码） ----------
+# 按目录名通配，不绑定具体工程名；任意子工程下的输出目录都忽略
+Objects/
+Listings/
+*.uvguix.*
+*.uvguix
+*.iex
+*.htm
+*.map
+*.lst
+*.sct
+
+# ---------- 压缩包 / 镜像 / 音视频（大文件，不进 git） ----------
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.iso
+*.img
+*.mp3
+*.wav
+*.flac
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# ---------- doc2md 抽取出来的图片目录（可随时重新生成） ----------
+*_media/
+
+# ---------- 依赖 / 缓存目录 ----------
+node_modules/
+.gradle/
+.idea/
+dist/
+target/
+
+local
+
+newappcom
